@@ -1,1 +1,1 @@
-# dr1
+dr1 türkçe yama dosyası (evet githubda tutuyorum 😢👏)
